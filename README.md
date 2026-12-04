@@ -1,5 +1,5 @@
 ## Hi there 👋
-Love codine!
+Love coding! World Pease!
 <!--
 **ke1rix/ke1rix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
